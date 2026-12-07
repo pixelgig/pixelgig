@@ -1,0 +1,10 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {published,articleUrl} from '../../lib/writing';
+import {render} from 'astro:content';
+export async function getStaticPaths(){return (await published()).map(entry=>({params:{slug:entry.id},props:{entry}}));}
+const {entry}=Astro.props;const {Content}=await render(entry);
+const related=(await published()).filter(e=>e.id!==entry.id&&e.data.tags.some(t=>entry.data.tags.includes(t)));
+---
+<Layout title={entry.data.title+' | PixelGig'} description={entry.data.description}><article class="section page writing"><a href="/journal/">← Journal</a><p class="eyebrow">{entry.data.kind} / {entry.data.date.toISOString().slice(0,10)}</p><h1>{entry.data.title}</h1><p class="intro">{entry.data.description}</p><p>{entry.data.tags.join(' · ')}</p><div class="prose"><Content/></div>{related.length>0&&<section><h2>Related reading</h2><ul>{related.map(e=><li><a href={articleUrl(e.id)}>{e.data.title}</a></li>)}</ul></section>}</article></Layout>
+<style>.writing{max-width:760px;margin-inline:auto}.writing h1{font-size:clamp(32px,5vw,56px)}.prose{font-size:17px;line-height:1.8;margin-block:32px}.prose :global(p){color:var(--text)}.prose :global(pre){overflow-x:auto;background:var(--panel);padding:16px}</style>

@@ -1,0 +1,5 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {github} from '../../lib/catalog.mjs';
+---
+<Layout title="Open source | PixelGig"><section class="section page"><p class="eyebrow">~/opensource</p><h1>Open<span class="accent"> source_</span></h1><p>Public, explicitly approved repositories. Refreshed automatically from GitHub at build time; private repositories are never fetched.</p><p class="mono muted">{github.syncedAt?'Last metadata change: '+github.syncedAt.slice(0,10):'Initial metadata sync pending.'}</p><div class="cards">{github.repositories.map(r=><article class="project-card"><h3><a href={r.url}>{r.name} ↗</a></h3><p>{r.description||'No repository description.'}</p><p>{r.language||'Language not reported'} · {r.stars} stars · {r.forks} forks{r.archived?' · Archived':''}</p>{r.release&&<a href={r.release.url}>Release: {r.release.name}</a>}</article>)}</div>{!github.repositories.length&&<a href="https://github.com/pixelgig?tab=repositories">Browse GitHub directly ↗</a>}</section></Layout>

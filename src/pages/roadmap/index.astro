@@ -1,0 +1,5 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {catalog} from '../../lib/catalog.mjs';
+---
+<Layout title="Roadmap | PixelGig"><section class="section page"><p class="eyebrow">~/roadmap</p><h1>Roadmap<span class="accent">_</span></h1><p>Proposed milestones, not guaranteed release dates.</p><div class="cards">{catalog.map(p=><article class="project-card"><h2><a href={'/projects/'+p.id+'/'}>{p.name}</a></h2><span class="tag">{p.status}</span><ul>{p.details.next?.map(x=><li>{x}</li>)}</ul></article>)}</div></section></Layout>

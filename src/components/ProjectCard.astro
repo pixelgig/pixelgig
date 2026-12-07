@@ -1,7 +1,7 @@
 ---
 const {project:p}=Astro.props;
 ---
-<article class="project-card" data-category={p.category} data-search={p.name.toLowerCase()+' '+p.description.toLowerCase()}><div class="card-top"><span class="pixel-icon" aria-hidden="true">{p.icon}</span><span class="tag">{p.category}</span></div><h3>{p.name}</h3><p>{p.description}</p><div class="card-bottom"><span class="status">{p.status}</span>{p.url ? <div class="card-actions"><a href={p.url}>{p.actionLabel ?? 'Explore ↗'}{!p.actionLabel && <span class="sr-only"> {p.name}</span>}</a>{p.sourceUrl && <a class="card-source" href={p.sourceUrl}>Source<span class="sr-only"> for {p.name} on GitHub</span></a>}</div>:<span class="muted">In planning</span>}</div></article>
+<article class="project-card" data-category={p.category} data-search={p.name.toLowerCase()+' '+p.description.toLowerCase()}><div class="card-top"><span class="pixel-icon" aria-hidden="true">{p.icon}</span><span class="tag">{p.category}</span></div><h3><a href={'/projects/'+p.id+'/'}>{p.name}</a></h3><p>{p.description}</p><div class="card-bottom"><span class="status">{p.status}</span><a href={'/projects/'+p.id+'/'} aria-label={'Details for '+p.name}>Details ↗</a>{p.url ? <div class="card-actions"><a href={p.url}>{p.actionLabel ?? 'Explore ↗'}{!p.actionLabel && <span class="sr-only"> {p.name}</span>}</a>{p.sourceUrl && <a class="card-source" href={p.sourceUrl}>Source<span class="sr-only"> for {p.name} on GitHub</span></a>}</div>:<span class="muted">In planning</span>}</div></article>
 <style>
   .card-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px 12px; }
   .card-source { color: var(--muted); }

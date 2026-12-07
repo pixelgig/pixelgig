@@ -1,0 +1,6 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import {published,articleUrl} from '../../lib/writing';
+const entries=(await published()).filter(e=>e.data.kind==='note');
+---
+<Layout title="Notes | PixelGig"><section class="section page"><p class="eyebrow">~/notes</p><h1>Notes<span class="accent">_</span></h1><p>Short technical observations.</p><div class="cards">{entries.map(e=><article class="project-card"><p class="mono muted">{e.data.date.toISOString().slice(0,10)}</p><h2><a href={articleUrl(e.id)}>{e.data.title}</a></h2><p>{e.data.description}</p></article>)}</div></section></Layout>

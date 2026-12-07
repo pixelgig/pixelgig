@@ -31,3 +31,6 @@ User requested retaining only the existing banner and replacing the entire READM
 
 ## Revision 8 / 2026-12-07
 Use BillBug as the sole name. The shared project record points the homepage, project directory and PixelShell's `open billbug` command to the live editor. The portfolio card provides a separate GitHub source link. The approved profile README, site design and BillBug hosting are unchanged.
+
+## Revision 9 / 2026-12-07 — PixelGig 2.0 feature upgrade
+User explicitly approved all five upgrades without confirmation. Existing approved README and BillBug live links retained. Added static public GitHub metadata sync (explicit public allowlist; no authentication token; fallback snapshot; daily workflow), project detail routes grounded in available documentation, native global search with Ctrl/Cmd+K, Markdown writing collections with journal, notes, changelog, roadmap, RSS and sitemap. Screenshots not fabricated; missing screenshots explicitly marked. PixelShell remains separate with local commands and shared content. Build/deploy verification recorded independently. No new paid infrastructure.

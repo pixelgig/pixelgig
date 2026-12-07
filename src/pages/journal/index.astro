@@ -1,4 +1,6 @@
 ---
 import Layout from '../../layouts/Layout.astro';
+import {published,articleUrl} from '../../lib/writing';
+const entries=await published();
 ---
-<Layout title="Journal | PixelGig"><section class="page section"><p class="eyebrow">~/journal</p><h1>Developer<span class="accent"> journal_</span></h1><p>No articles published yet. This space is reserved for technical notes, tutorials and project retrospectives.</p><a class="button" href="/projects/">Explore projects instead</a></section></Layout>
+<Layout title="Journal | PixelGig"><section class="section page"><p class="eyebrow">~/journal</p><h1>Developer<span class="accent"> journal_</span></h1><p>Technical articles, short notes and ecosystem updates.</p><div class="actions"><a class="button" href="/notes/">Notes</a><a class="button" href="/changelog/">Changelog</a><a class="button" href="/rss.xml">RSS ↗</a></div><div class="section cards">{entries.map(e=><article class="project-card"><span class="tag">{e.data.kind}</span><p class="mono muted">{e.data.date.toISOString().slice(0,10)}</p><h2><a href={articleUrl(e.id)}>{e.data.title}</a></h2><p>{e.data.description}</p><p>{e.data.tags.join(' · ')}</p></article>)}</div></section></Layout>

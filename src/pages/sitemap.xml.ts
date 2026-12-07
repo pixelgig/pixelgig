@@ -1,0 +1,3 @@
+import {published,articleUrl} from '../lib/writing';
+import {catalog} from '../lib/catalog.mjs';
+export async function GET(){const paths=['/','/about/','/projects/','/lab/','/tools/','/journal/','/notes/','/changelog/','/roadmap/','/opensource/','/terminal/',...catalog.map(p=>'/projects/'+p.id+'/'),...(await published()).map(e=>articleUrl(e.id))];return new Response('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+paths.map(p=>'<url><loc>https://pixelgig.top'+p+'</loc></url>').join('')+'</urlset>',{headers:{'Content-Type':'application/xml; charset=utf-8'}});}
