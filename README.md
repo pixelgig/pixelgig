@@ -1,32 +1,43 @@
 <a href="https://pixelgig.top/"><img src="./brand/github/banner.svg" alt="Gaurav Chaudhary — PixelGig, independent developer. Small pixels. Big possibilities." width="960"></a>
 
-[**Portfolio ↗**](https://pixelgig.top/) · [**Terminal >_**](https://pixelgig.top/terminal/) · [**Projects**](https://pixelgig.top/projects/) · [**Lab**](https://pixelgig.top/lab/) · [**X**](https://x.com/_pixelgig)
+```console
+pixelgig@github:~$ whoami
+Gaurav Chaudhary (PixelGig)
+Independent developer | Open-source enthusiast
 
-### `>_ whoami` · About me
+pixelgig@github:~$ cat about.txt
+Building practical tools for the open web.
+Exploring browser-first and privacy-conscious software.
+Small pixels. Big possibilities.
 
-- Independent developer and open-source enthusiast.
-- Interested in web development, browser-first utilities and privacy-conscious software.
-- Building practical tools, exploring new technologies and sharing experiments through [PixelGig](https://pixelgig.top/).
+pixelgig@github:~$ ls interests/
+web-development/   open-source/
+browser-tools/     software-experiments/
+```
 
-### `>_ ls projects/` · Featured projects
+**`pixelgig@github:~$ ls projects/`**
 
-- [**FreeTrove**](https://freetrove.pages.dev/) — Discover free resources for developers and creators.
-- [**BillBug / Invox**](https://github.com/pixelgig/BillBug) — Browser-first invoice and billing tools.
-- [**UPI QR Generator**](https://github.com/pixelgig/UPI-Qr-Generator) — Practical QR code utility.
-- [**PhantomOS**](https://github.com/pixelgig/PhantomOS) — Software exploration and experimentation.
+- `drwx` [FreeTrove/](https://freetrove.pages.dev/) — Free resource discovery.
+- `drwx` [BillBug/](https://github.com/pixelgig/BillBug) — Invoice and billing tools.
+- `drwx` [UPI-QR-Generator/](https://github.com/pixelgig/UPI-Qr-Generator) — QR code utility.
+- `drwx` [PhantomOS/](https://github.com/pixelgig/PhantomOS) — Software experiments.
+- `plan` Memoir/ — Self-hosted AI memory.
+- `plan` PDF-Lab/ — Browser-native OCR and PDF editing.
 
-[View all projects →](https://pixelgig.top/projects/)
+**`pixelgig@github:~$ help`**
 
-### `>_ neofetch` · GitHub activity
-
-<a href="https://github.com/pixelgig?tab=repositories"><img src="./brand/github/repository-snapshot.svg" alt="16 public repositories, verified 7 December 2026" width="440"></a>
-
-[View contributions and repository activity →](https://github.com/pixelgig?tab=overview)
+| Command | Description |
+| :--- | :--- |
+| [`open portfolio`](https://pixelgig.top/) | Open my graphical portfolio |
+| [`launch terminal`](https://pixelgig.top/terminal/) | Enter the interactive PixelShell |
+| [`cd projects/`](https://pixelgig.top/projects/) | Browse all projects |
+| [`cd lab/`](https://pixelgig.top/lab/) | Explore experiments |
+| [`cd tools/`](https://pixelgig.top/tools/) | Discover software utilities |
+| [`cd journal/`](https://pixelgig.top/journal/) | Read technical notes |
+| [`open socials`](https://x.com/_pixelgig) | Find me on X |
 
 <details>
-<summary><code>&gt;_ git clone</code> · More about PixelGig and local development</summary>
-
-The portfolio is a static Astro website with an independent browser terminal. It is hosted on Cloudflare Pages.
+<summary><code>pixelgig@github:~$ git clone</code></summary>
 
 ```bash
 git clone https://github.com/pixelgig/pixelgig.git
@@ -37,10 +48,13 @@ npm test
 npm run build
 ```
 
-[Project documentation](docs/project.md) · [Engineering rules](AGENTS.md) · [Upstream credits](THIRD_PARTY_NOTICES.md)
+[`cat project.md`](docs/project.md) · [`cat AGENTS.md`](AGENTS.md) · [`cat THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md)
 
 </details>
 
----
+```console
+pixelgig@github:~$ echo $MISSION
+Small pixels. Big possibilities.
 
-`pixelgig@github:~$` **Small pixels. Big possibilities.** `█`
+pixelgig@github:~$ █
+```
