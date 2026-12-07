@@ -19,3 +19,6 @@ Themed GitHub profile README using the current website monogram, Cyber Lime / El
 
 ## Revision 4 / 2026-12-07
 Extended the approved six-color palette throughout the GitHub profile README with locally stored SVG section panels, project cards, navigation and footer. All linked projects retain their existing URLs; planned projects remain explicitly labelled. Accessible plain-text fallback and development instructions preserved. GitHub native interface, pinned items and contribution heatmap are controlled by visitor themes and cannot be styled by a README. Palette source saved under brand/github/palette.json. Browser visual verification pending.
+
+## Revision 5 / 2026-12-07
+User supplied a native GitHub profile reference and rejected image-only stacked project cards. Replaced profile with a compact left-aligned banner, native Markdown navigation and content, four linked featured projects and a dated verified public-repository snapshot. Removed card/panel references from README without deleting historical assets. GitHub native theme remains visitor-controlled. No fabricated stars, commits, streak or article counts. Live visual rendering and automatic statistics refresh remain pending.
