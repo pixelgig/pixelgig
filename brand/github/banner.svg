@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" aria-labelledby="title desc">
+<title id="title">PixelGig — Small pixels. Big possibilities.</title>
+<desc id="desc">Dark terminal-inspired header with a lime and violet pixel monogram.</desc>
+<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#293245" stroke-opacity=".5"/></pattern><clipPath id="clip"><rect x="1" y="1" width="958" height="276" rx="13"/></clipPath></defs>
+<g clip-path="url(#clip)">
+<rect width="960" height="278" fill="#0B0D12"/>
+<rect width="960" height="278" fill="url(#grid)"/>
+<rect width="960" height="42" fill="#111827"/>
+<path d="M0 42H960M0 234H960" stroke="#303747"/>
+<circle cx="23" cy="21" r="5" fill="#A3E635"/><circle cx="41" cy="21" r="5" fill="#8B5CF6"/><circle cx="59" cy="21" r="5" fill="#475569"/>
+<g font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#94A3B8"><text x="82" y="26">pixelgig@github: ~/profile</text><text x="930" y="26" text-anchor="end">DIGITAL HQ / 001</text></g>
+<rect x="34" y="69" width="150" height="142" fill="#111827" stroke="#303747"/>
+<g transform="translate(56 84)" fill="#A3E635"><rect width="31" height="26" rx="4"/><rect x="36" width="31" height="26" rx="4"/><rect x="72" width="31" height="26" rx="4"/><rect x="72" y="31" width="31" height="26" rx="4"/><rect y="62" width="31" height="26" rx="4"/><rect x="36" y="62" width="31" height="26" rx="4"/><rect y="93" width="31" height="26" rx="4" fill="#8B5CF6"/></g>
+<text x="217" y="86" font-family="ui-monospace,Consolas,monospace" font-size="14" fill="#A3E635">■ HELLO, WORLD.</text>
+<text x="211" y="152" font-family="Arial,Helvetica,sans-serif" font-weight="800" font-size="68" letter-spacing="-3" fill="#F8FAFC">Pixel<tspan fill="#A3E635">Gig</tspan><tspan fill="#8B5CF6" font-size="50">_</tspan></text>
+<text x="217" y="183" font-family="Arial,Helvetica,sans-serif" font-weight="600" font-size="22" fill="#F8FAFC">Small pixels. Big possibilities.</text>
+<text x="217" y="208" font-family="ui-monospace,Consolas,monospace" font-size="12" fill="#94A3B8">BUILD / EXPLORE / SHARE</text>
+<g fill="#A3E635" opacity=".8"><rect x="850" y="84" width="16" height="16"/><rect x="874" y="108" width="16" height="16"/><rect x="898" y="132" width="16" height="16"/></g><rect x="850" y="156" width="16" height="16" fill="#8B5CF6"/>
+<rect y="235" width="960" height="43" fill="#111827"/><text x="34" y="261" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#94A3B8">INDEPENDENT DEVELOPER · OPEN SOURCE · BROWSER-FIRST TOOLS</text><text x="930" y="261" font-family="ui-monospace,Consolas,monospace" font-size="13" fill="#A3E635" text-anchor="end">PIXELGIG.TOP ↗</text>
+</g><rect x="1" y="1" width="958" height="276" rx="13" fill="none" stroke="#303747"/>
+</svg>

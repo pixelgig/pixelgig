@@ -13,3 +13,6 @@ Initial website, shared project data, routes, profile README, separate terminal 
 
 ## Revision 2 / 2026-12-07
 User requested complete separation of graphical portfolio and terminal interfaces. Dedicated TerminalLayout and scoped terminal stylesheet; no shared graphical navigation/footer, full dynamic viewport, terminal-only theme persistence, mobile command input, corrected literal newline in welcome text, single visible interface switch in each layout. Shared project data retained; terminal lab/tools/journal outputs remain within the shell. Deployment and browser verification tracked separately.
+
+## Revision 3 / 2026-12-07
+Themed GitHub profile README using the current website monogram, Cyber Lime / Electric Violet palette, terminal-style headings, linked local SVG banner and interface buttons, project listings aligned with shared data, interests, stack and retained development instructions. No external badge services or invented statistics. Profile rendering needs visual verification on GitHub. Update README listings when public project data changes.
