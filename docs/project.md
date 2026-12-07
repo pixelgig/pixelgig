@@ -16,3 +16,6 @@ User requested complete separation of graphical portfolio and terminal interface
 
 ## Revision 3 / 2026-12-07
 Themed GitHub profile README using the current website monogram, Cyber Lime / Electric Violet palette, terminal-style headings, linked local SVG banner and interface buttons, project listings aligned with shared data, interests, stack and retained development instructions. No external badge services or invented statistics. Profile rendering needs visual verification on GitHub. Update README listings when public project data changes.
+
+## Revision 4 / 2026-12-07
+Extended the approved six-color palette throughout the GitHub profile README with locally stored SVG section panels, project cards, navigation and footer. All linked projects retain their existing URLs; planned projects remain explicitly labelled. Accessible plain-text fallback and development instructions preserved. GitHub native interface, pinned items and contribution heatmap are controlled by visitor themes and cannot be styled by a README. Palette source saved under brand/github/palette.json. Browser visual verification pending.
