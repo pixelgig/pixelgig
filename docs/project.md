@@ -10,3 +10,6 @@ WarpPortfolio by MarcosKlender: README declares MIT and repository owner permiss
 
 ## Revision 1 / 2026-12-07
 Initial website, shared project data, routes, profile README, separate terminal and Cloudflare headers. Build and deployment verification pending. Planned: exact brand assets, full upstream comparison, dependency audit, CI, accessibility/browser testing, project detail pages, RSS, search, GitHub metadata sync, custom domain and SSL. Do not invent project statuses or personal information.
+
+## Revision 2 / 2026-12-07
+User requested complete separation of graphical portfolio and terminal interfaces. Dedicated TerminalLayout and scoped terminal stylesheet; no shared graphical navigation/footer, full dynamic viewport, terminal-only theme persistence, mobile command input, corrected literal newline in welcome text, single visible interface switch in each layout. Shared project data retained; terminal lab/tools/journal outputs remain within the shell. Deployment and browser verification tracked separately.

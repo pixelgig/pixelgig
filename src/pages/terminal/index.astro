@@ -1,11 +1,23 @@
 ---
-import Layout from '../../layouts/Layout.astro';
+import TerminalLayout from '../../layouts/TerminalLayout.astro';
 ---
-<Layout title="PixelShell | PixelGig"><section class="section page"><p class="eyebrow">~/terminal</p><h1>Pixel<span class="accent">Shell_</span></h1><p>A simulated terminal. Commands run only in your browser; no remote shell access.</p><div class="shell"><div class="mono accent">PIXELGIG SHELL / 0.1</div><div class="shell-quick">{['help','projects','whoami','neofetch','clear'].map(c=><button type="button" data-command={c}>{c}</button>)}</div><div id="output" role="log" aria-live="polite"><pre>Small pixels. Big possibilities.\nType help to explore.</pre></div><form id="shell-form"><label for="cmd" id="prompt" class="accent">pixelgig@web:~/home $</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="500" aria-label="Terminal command"/><button type="submit">Run ↵</button></form><p class="muted" id="hints">Tab: autocomplete · ↑↓: history · Ctrl+L: clear</p></div></section><script>
+<TerminalLayout>
+<div id="output" class="output" role="log" aria-live="polite" aria-label="Terminal output" tabindex="0">
+<pre class="boot"><strong>PIXELSHELL / 0.2</strong>
+Small pixels. Big possibilities.
+Browser shell · No remote execution.
+
+Type help to explore.</pre>
+</div>
+<div class="shell-quick" aria-label="Command shortcuts">{['help','projects','whoami','neofetch','clear'].map(c=><button type="button" data-command={c}>{c}</button>)}</div>
+<form id="shell-form"><label for="cmd" id="prompt">pixelgig@web:~/home $</label><input id="cmd" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="500" placeholder="Type a command…" aria-label="Terminal command" enterkeyhint="send"/><button class="run" type="submit">↵ Run</button></form>
+<p id="hints">Tab: autocomplete · ↑↓: history · Ctrl+L: clear</p>
+<script>
 import {commands,execute} from '../../lib/shell.mjs';
 const input=document.querySelector<HTMLInputElement>('#cmd')!,output=document.querySelector('#output')!,prompt=document.querySelector('#prompt')!,hints=document.querySelector('#hints')!;
+try{document.documentElement.dataset.theme=localStorage.getItem('pixelshell-theme')||'dark'}catch{}
 const state={cwd:'home',history:[] as string[]};let pointer=0;
-function run(raw:string){raw=raw.trim();if(!raw)return;state.history.push(raw);pointer=state.history.length;const r=execute(raw,state);if(r.cwd){state.cwd=r.cwd;prompt.textContent='pixelgig@web:~/'+r.cwd+' $';}if(r.navigate){location.assign(r.navigate);return;}if(r.theme){document.documentElement.dataset.theme=r.theme;try{localStorage.setItem('pixelgig-theme',r.theme)}catch{}}if(r.clear){output.replaceChildren();}else{const line=document.createElement('pre');line.textContent='$ '+raw+'\n'+(r.text||'');output.append(line);if(r.url){const link=document.createElement('a');link.href=r.url;link.textContent=r.url;output.append(link);}}input.value='';hints.textContent='Tab: autocomplete · ↑↓: history · Ctrl+L: clear';input.focus();}
+function run(raw:string){raw=raw.trim();if(!raw)return;state.history.push(raw);pointer=state.history.length;const r=execute(raw,state);if(r.cwd){state.cwd=r.cwd;prompt.textContent='pixelgig@web:~/'+r.cwd+' $';}if(r.navigate){location.assign(r.navigate);return;}if(r.theme){document.documentElement.dataset.theme=r.theme;try{localStorage.setItem('pixelshell-theme',r.theme)}catch{}}if(r.clear){output.replaceChildren();}else{const line=document.createElement('pre');line.textContent='$ '+raw+'\n'+(r.text||'');output.append(line);if(r.url){const link=document.createElement('a');link.href=r.url;link.textContent=r.url;output.append(link);}}input.value='';hints.textContent='Tab: autocomplete · ↑↓: history · Ctrl+L: clear';output.scrollTop=output.scrollHeight;input.focus({preventScroll:true});}
 document.querySelector('#shell-form')!.addEventListener('submit',e=>{e.preventDefault();run(input.value);});document.querySelectorAll<HTMLElement>('[data-command]').forEach(b=>b.addEventListener('click',()=>run(b.dataset.command||'')));
 input.addEventListener('keydown',e=>{if(e.key==='ArrowUp'||e.key==='ArrowDown'){e.preventDefault();pointer=Math.max(0,Math.min(state.history.length,pointer+(e.key==='ArrowUp'?-1:1)));input.value=state.history[pointer]||'';}else if(e.key==='Tab'&&input.value.trim()&&!e.shiftKey){const m=commands.filter(c=>c.startsWith(input.value));if(m.length){e.preventDefault();if(m.length===1)input.value=m[0];else hints.textContent=m.join(' · ');}}else if(e.ctrlKey&&e.key==='l'){e.preventDefault();run('clear');}});
-</script></Layout>
+</script></TerminalLayout>
