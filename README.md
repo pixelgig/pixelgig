@@ -2,13 +2,13 @@
 
 [**Portfolio ↗**](https://pixelgig.top/) · [**Terminal >_**](https://pixelgig.top/terminal/) · [**Projects**](https://pixelgig.top/projects/) · [**Lab**](https://pixelgig.top/lab/) · [**X**](https://x.com/_pixelgig)
 
-### About me
+### `>_ whoami` · About me
 
 - Independent developer and open-source enthusiast.
 - Interested in web development, browser-first utilities and privacy-conscious software.
 - Building practical tools, exploring new technologies and sharing experiments through [PixelGig](https://pixelgig.top/).
 
-### Featured projects
+### `>_ ls projects/` · Featured projects
 
 - [**FreeTrove**](https://freetrove.pages.dev/) — Discover free resources for developers and creators.
 - [**BillBug / Invox**](https://github.com/pixelgig/BillBug) — Browser-first invoice and billing tools.
@@ -17,14 +17,14 @@
 
 [View all projects →](https://pixelgig.top/projects/)
 
-### GitHub activity
+### `>_ neofetch` · GitHub activity
 
 <a href="https://github.com/pixelgig?tab=repositories"><img src="./brand/github/repository-snapshot.svg" alt="16 public repositories, verified 7 December 2026" width="440"></a>
 
 [View contributions and repository activity →](https://github.com/pixelgig?tab=overview)
 
 <details>
-<summary>More about PixelGig and local development</summary>
+<summary><code>&gt;_ git clone</code> · More about PixelGig and local development</summary>
 
 The portfolio is a static Astro website with an independent browser terminal. It is hosted on Cloudflare Pages.
 
@@ -40,3 +40,7 @@ npm run build
 [Project documentation](docs/project.md) · [Engineering rules](AGENTS.md) · [Upstream credits](THIRD_PARTY_NOTICES.md)
 
 </details>
+
+---
+
+`pixelgig@github:~$` **Small pixels. Big possibilities.** `█`
