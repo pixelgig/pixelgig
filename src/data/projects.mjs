@@ -1,6 +1,6 @@
 export const projects=[
 {id:'freetrove',name:'FreeTrove',category:'Web',icon:'▦',description:'Discover free resources for developers and creators.',url:'https://freetrove.pages.dev/',status:'Live site'},
-{id:'billbug',name:'BillBug / Invox',category:'Utility',icon:'▤',description:'Browser-first invoice and billing tools.',url:'https://github.com/pixelgig/BillBug',status:'Repository'},
+{id:'billbug',name:'BillBug',category:'Utility',icon:'▤',description:'Create an invoice in your browser, check GST totals, then download a PDF or print.',url:'https://billbug.pages.dev/',actionLabel:'Open BillBug',sourceUrl:'https://github.com/pixelgig/BillBug',status:'Live site'},
 {id:'memoir',name:'Memoir',category:'AI',icon:'◇',description:'Exploring self-hosted memory for AI workflows.',status:'Planned'},
 {id:'phantomos',name:'PhantomOS',category:'System',icon:'▣',description:'Software exploration and experimentation.',url:'https://github.com/pixelgig/PhantomOS',status:'Repository'},
 {id:'pdf-lab',name:'PDF Lab',category:'Utility',icon:'▧',description:'Privacy-first, browser-native OCR and PDF editing.',status:'Planned'},

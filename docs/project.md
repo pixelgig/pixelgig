@@ -28,3 +28,6 @@ Retained approved compact native GitHub README and existing banner, links, proje
 
 ## Revision 7 / 2026-12-07
 User requested retaining only the existing banner and replacing the entire README body with a terminal-style profile. Removed GitHub activity and statistics from README entirely. Added native console transcript, terminal project directory, linked command help and collapsible clone instructions. No new image panels; banner unchanged. GitHub native theme controls console colors. Render not independently verified.
+
+## Revision 8 / 2026-12-07
+Use BillBug as the sole name. The shared project record points the homepage, project directory and PixelShell's `open billbug` command to the live editor. The portfolio card provides a separate GitHub source link. The approved profile README, site design and BillBug hosting are unchanged.
