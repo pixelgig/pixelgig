@@ -22,3 +22,6 @@ Extended the approved six-color palette throughout the GitHub profile README wit
 
 ## Revision 5 / 2026-12-07
 User supplied a native GitHub profile reference and rejected image-only stacked project cards. Replaced profile with a compact left-aligned banner, native Markdown navigation and content, four linked featured projects and a dated verified public-repository snapshot. Removed card/panel references from README without deleting historical assets. GitHub native theme remains visitor-controlled. No fabricated stars, commits, streak or article counts. Live visual rendering and automatic statistics refresh remain pending.
+
+## Revision 6 / 2026-12-07
+Retained approved compact native GitHub README and existing banner, links, project list and repository snapshot. Added subtle monospace terminal command section headings and closing shell prompt; no new graphical panels. Visual rendering not independently verified.
