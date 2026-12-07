@@ -25,3 +25,6 @@ User supplied a native GitHub profile reference and rejected image-only stacked 
 
 ## Revision 6 / 2026-12-07
 Retained approved compact native GitHub README and existing banner, links, project list and repository snapshot. Added subtle monospace terminal command section headings and closing shell prompt; no new graphical panels. Visual rendering not independently verified.
+
+## Revision 7 / 2026-12-07
+User requested retaining only the existing banner and replacing the entire README body with a terminal-style profile. Removed GitHub activity and statistics from README entirely. Added native console transcript, terminal project directory, linked command help and collapsible clone instructions. No new image panels; banner unchanged. GitHub native theme controls console colors. Render not independently verified.
