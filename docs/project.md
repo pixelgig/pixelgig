@@ -1,0 +1,12 @@
+# PixelGig master project / revision 1
+
+Approved: graphical terminal-inspired homepage, Cyber Lime and Electric Violet, dedicated /terminal/, existing pixelgig/pixelgig repo, Cloudflare Pages Free, zero mandatory paid infrastructure. Tagline: Small pixels. Big possibilities.
+
+## Architecture
+Static Astro pages, shared project and profile data, local browser terminal, no backend or analytics. Original upstream sources were partially inspected through GitHub; clone and dependency installation unavailable in execution environment. Initial implementation adapts the Warp prompt/layout pattern and implements terminal functionality locally; not a full upstream import. Brand favicon is an approximate monogram pending exact asset integration.
+
+## Attribution
+WarpPortfolio by MarcosKlender: README declares MIT and repository owner permission confirmed by user. Sat Naing terminal portfolio: MIT, copyright 2024 Sat Naing. See THIRD_PARTY_NOTICES.md.
+
+## Revision 1 / 2026-12-07
+Initial website, shared project data, routes, profile README, separate terminal and Cloudflare headers. Build and deployment verification pending. Planned: exact brand assets, full upstream comparison, dependency audit, CI, accessibility/browser testing, project detail pages, RSS, search, GitHub metadata sync, custom domain and SSL. Do not invent project statuses or personal information.

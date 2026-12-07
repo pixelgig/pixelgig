@@ -1,0 +1,4 @@
+---
+const {project:p}=Astro.props;
+---
+<article class="project-card" data-category={p.category} data-search={p.name.toLowerCase()+' '+p.description.toLowerCase()}><div class="card-top"><span class="pixel-icon" aria-hidden="true">{p.icon}</span><span class="tag">{p.category}</span></div><h3>{p.name}</h3><p>{p.description}</p><div class="card-bottom"><span class="status">{p.status}</span>{p.url ? <a href={p.url}>Explore ↗<span class="sr-only"> {p.name}</span></a>:<span class="muted">In planning</span>}</div></article>

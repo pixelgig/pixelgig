@@ -1,0 +1,6 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import {projects} from '../../data/projects.mjs';
+---
+<Layout title="Projects | PixelGig"><section class="section page"><p class="eyebrow">~/projects</p><h1>Project<span class="accent"> directory_</span></h1><p>Software, utilities and experiments from PixelGig.</p><div class="filters"><label>Search <input id="search" type="search" placeholder="Find a project"/></label><label>Category <select id="category"><option>All</option>{[...new Set(projects.map(p=>p.category))].map(c=><option>{c}</option>)}</select></label></div><p id="count" aria-live="polite">{projects.length} projects</p><div class="cards">{projects.map(project=><ProjectCard project={project}/>)}</div></section><script>const q=document.querySelector<HTMLInputElement>('#search')!,c=document.querySelector<HTMLSelectElement>('#category')!,cards=[...document.querySelectorAll<HTMLElement>('.project-card')];function filter(){let count=0;for(const el of cards){const show=(c.value==='All'||el.dataset.category===c.value)&&!!el.dataset.search?.includes(q.value.toLowerCase().trim());el.hidden=!show;if(show)count++;}document.querySelector('#count')!.textContent=count+' projects';}q.addEventListener('input',filter);c.addEventListener('change',filter);</script></Layout>

@@ -1,0 +1,11 @@
+---
+import '../styles/global.css';
+const {title='PixelGig',description='Small pixels. Big possibilities.',noindex=false}=Astro.props;
+const canonical=new URL(Astro.url.pathname,Astro.site);
+---
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><meta name="theme-color" content="#0B0D12"/><meta name="description" content={description}/><link rel="canonical" href={canonical}/><link rel="icon" href="/favicon.svg" type="image/svg+xml"/><meta property="og:title" content={title}/><meta property="og:description" content={description}/>{noindex && <meta name="robots" content="noindex,nofollow"/>}<title>{title}</title></head>
+<body><a class="skip" href="#main">Skip to content</a><header class="nav"><a class="brand" href="/" aria-label="PixelGig home"><img src="/favicon.svg" alt="" width="30" height="30"/>Pixel<span>Gig</span></a><nav aria-label="Main navigation"><a href="/projects/">Projects</a><a href="/lab/">Lab</a><a href="/journal/">Journal</a><a href="/about/">About</a><a class="terminal-link" href="/terminal/">&gt;_ Terminal</a><button id="theme" aria-label="Toggle color theme">◐</button></nav></header><main id="main"><slot/></main><footer><span>© 2026 PixelGig · Built for the open web.</span><a href="https://github.com/pixelgig">GitHub ↗</a><a href="/docs/">Docs</a><span class="accent">[ EOF ]</span></footer><script>
+const root=document.documentElement;try{root.dataset.theme=localStorage.getItem('pixelgig-theme')||'dark'}catch{}
+document.querySelector('#theme')?.addEventListener('click',()=>{const theme=root.dataset.theme==='light'?'dark':'light';root.dataset.theme=theme;try{localStorage.setItem('pixelgig-theme',theme)}catch{}});
+</script></body></html>

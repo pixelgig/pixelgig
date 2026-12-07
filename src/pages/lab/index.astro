@@ -1,0 +1,6 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import {projects} from '../../data/projects.mjs';
+---
+<Layout title="Lab | PixelGig"><section class="page section"><p class="eyebrow">~/lab</p><h1>Pixel<span class="accent">Lab_</span></h1><p>Ideas and experiments. Planned projects are explicitly labelled.</p><div class="cards">{projects.filter(p=>p.status==='Planned').map(project=><ProjectCard project={project}/>)}</div></section></Layout>
