@@ -1,6 +1,28 @@
 {
-  "syncedAt": "2026-12-27T11:16:27.958Z",
+  "syncedAt": "2026-12-28T05:51:30.024Z",
   "repositories": [
+    {
+      "name": "aash",
+      "description": "Aash Logistics Website",
+      "language": "CSS",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2024-02-18T12:18:02Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/aash",
+      "release": null
+    },
+    {
+      "name": "aniversary",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-01-31T10:02:43Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/aniversary",
+      "release": null
+    },
     {
       "name": "BillBug",
       "description": "",
@@ -50,6 +72,17 @@
       "release": null
     },
     {
+      "name": "Netmirror",
+      "description": "Ad-free, privacy-hardened NetMirror Android APK by smartworldarafath — Redesigned Liquid Glass UI, 120Hz VRR, tablet support, automated ad bypass & zero-tracker security.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-26T05:33:32Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/Netmirror",
+      "release": null
+    },
+    {
       "name": "nividhi-storefront",
       "description": "",
       "language": "HTML",
@@ -77,10 +110,36 @@
       "language": "Astro",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-26T11:07:01Z",
+      "updatedAt": "2026-12-27T11:16:28Z",
       "archived": false,
       "url": "https://github.com/pixelgig/pixelgig",
       "release": null
+    },
+    {
+      "name": "PixFiles",
+      "description": "",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-28T00:37:23Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/PixFiles",
+      "release": null
+    },
+    {
+      "name": "PixKey",
+      "description": "Open-source Android vault, quota dashboard, and AI chat Playground for managing API keys across providers. Encrypts credentials on-device with SQLCipher & Android Keystore, tracks rate limits, routes requests, and exports configs for coding agents—with zero analytics or accounts.",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-21T18:29:26Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/PixKey",
+      "release": {
+        "name": "PixKey 0.4.4",
+        "url": "https://github.com/pixelgig/PixKey/releases/tag/v0.4.4",
+        "date": "2026-12-20T23:36:21Z"
+      }
     },
     {
       "name": "plx-native",
@@ -91,6 +150,17 @@
       "updatedAt": "2026-11-30T23:11:20Z",
       "archived": false,
       "url": "https://github.com/pixelgig/plx-native",
+      "release": null
+    },
+    {
+      "name": "RuleRoute",
+      "description": "",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-24T03:37:29Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/RuleRoute",
       "release": null
     },
     {
@@ -131,6 +201,28 @@
       "release": null
     },
     {
+      "name": "Valentine",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-01T04:18:23Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/Valentine",
+      "release": null
+    },
+    {
+      "name": "Wabe",
+      "description": "",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "updatedAt": "2026-12-28T03:11:08Z",
+      "archived": false,
+      "url": "https://github.com/pixelgig/Wabe",
+      "release": null
+    },
+    {
       "name": "Weather-App",
       "description": "We've created a simple weather app that allows users to retrieve current weather information for any location.",
       "language": "CSS",
@@ -154,6 +246,12 @@
     }
   ],
   "commits": [
+    {
+      "sha": "75838d0",
+      "message": "chore: refresh public GitHub metadata",
+      "date": "2026-12-27T11:16:28Z",
+      "url": "https://github.com/pixelgig/pixelgig/commit/75838d05ca2406bf07eea533576793171bd096a5"
+    },
     {
       "sha": "cecc774",
       "message": "chore: refresh public GitHub metadata",
@@ -195,12 +293,6 @@
       "message": "chore: refresh public GitHub metadata",
       "date": "2026-12-20T10:15:04Z",
       "url": "https://github.com/pixelgig/pixelgig/commit/ab6a49346883217409f727a5641c4ef8169aa1ef"
-    },
-    {
-      "sha": "544c49f",
-      "message": "chore: refresh public GitHub metadata",
-      "date": "2026-12-19T10:10:36Z",
-      "url": "https://github.com/pixelgig/pixelgig/commit/544c49f60a9e2b18a05ce5e61d29e424468e0624"
     }
   ]
 }

@@ -34,3 +34,7 @@ Use BillBug as the sole name. The shared project record points the homepage, pro
 
 ## Revision 9 / 2026-12-07 — PixelGig 2.0 feature upgrade
 User explicitly approved all five upgrades without confirmation. Existing approved README and BillBug live links retained. Added static public GitHub metadata sync (explicit public allowlist; no authentication token; fallback snapshot; daily workflow), project detail routes grounded in available documentation, native global search with Ctrl/Cmd+K, Markdown writing collections with journal, notes, changelog, roadmap, RSS and sitemap. Screenshots not fabricated; missing screenshots explicitly marked. PixelShell remains separate with local commands and shared content. Build/deploy verification recorded independently. No new paid infrastructure.
+
+## Revision 10 — Public project directory
+
+The Projects directory includes all 21 public repositories in the approved GitHub list alongside three existing non-repository projects. Cards are searchable by repository name. Update the shared catalog and allowlist together when publishing a new repository. Empty repositories are labeled explicitly. Only projects with documented next steps appear on the roadmap.
