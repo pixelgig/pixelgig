@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T05:51:30.024Z",
+  "syncedAt": "2026-12-28T13:25:03.402Z",
   "repositories": [
     {
       "name": "aash",
@@ -107,10 +107,10 @@
     {
       "name": "pixelgig",
       "description": "",
-      "language": "Astro",
+      "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-27T11:16:28Z",
+      "updatedAt": "2026-12-28T05:52:23Z",
       "archived": false,
       "url": "https://github.com/pixelgig/pixelgig",
       "release": null
@@ -217,7 +217,7 @@
       "language": "Kotlin",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-28T03:11:08Z",
+      "updatedAt": "2026-12-28T06:05:57Z",
       "archived": false,
       "url": "https://github.com/pixelgig/Wabe",
       "release": null
@@ -246,6 +246,12 @@
     }
   ],
   "commits": [
+    {
+      "sha": "fe77530",
+      "message": "List all 21 public PixelGig repositories in the searchable Projects directory",
+      "date": "2026-12-28T05:52:21Z",
+      "url": "https://github.com/pixelgig/pixelgig/commit/fe77530df2321b13f026d55b45be94f6858ee58c"
+    },
     {
       "sha": "75838d0",
       "message": "chore: refresh public GitHub metadata",
@@ -287,12 +293,6 @@
       "message": "chore: refresh public GitHub metadata",
       "date": "2026-12-21T12:00:23Z",
       "url": "https://github.com/pixelgig/pixelgig/commit/9512c5cb810d5bdf5b7e3bef2176b48ec40a2e20"
-    },
-    {
-      "sha": "ab6a493",
-      "message": "chore: refresh public GitHub metadata",
-      "date": "2026-12-20T10:15:04Z",
-      "url": "https://github.com/pixelgig/pixelgig/commit/ab6a49346883217409f727a5641c4ef8169aa1ef"
     }
   ]
 }
