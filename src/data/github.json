@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T12:49:07.501Z",
+  "syncedAt": "2026-12-30T12:00:04.334Z",
   "repositories": [
     {
       "name": "aash",
@@ -110,7 +110,7 @@
       "language": "JavaScript",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-28T13:25:04Z",
+      "updatedAt": "2026-12-29T12:49:08Z",
       "archived": false,
       "url": "https://github.com/pixelgig/pixelgig",
       "release": null
@@ -155,10 +155,10 @@
     {
       "name": "RuleRoute",
       "description": "",
-      "language": null,
+      "language": "Astro",
       "stars": 0,
       "forks": 0,
-      "updatedAt": "2026-12-24T03:37:29Z",
+      "updatedAt": "2026-12-30T04:31:37Z",
       "archived": false,
       "url": "https://github.com/pixelgig/RuleRoute",
       "release": null
@@ -247,6 +247,12 @@
   ],
   "commits": [
     {
+      "sha": "b671f2c",
+      "message": "chore: refresh public GitHub metadata",
+      "date": "2026-12-29T12:49:07Z",
+      "url": "https://github.com/pixelgig/pixelgig/commit/b671f2c9db95e9bfd824d9b94839b3461ed5b2af"
+    },
+    {
       "sha": "3f1b688",
       "message": "chore: refresh public GitHub metadata",
       "date": "2026-12-28T13:25:03Z",
@@ -287,12 +293,6 @@
       "message": "chore: refresh public GitHub metadata",
       "date": "2026-12-23T11:39:44Z",
       "url": "https://github.com/pixelgig/pixelgig/commit/53a7940dba6e9cffec5c60d8ff5aa3145d15b53f"
-    },
-    {
-      "sha": "91944bf",
-      "message": "chore: refresh public GitHub metadata",
-      "date": "2026-12-22T11:49:01Z",
-      "url": "https://github.com/pixelgig/pixelgig/commit/91944bfcdd74e604d6bc865253c96b2fc4dd080c"
     }
   ]
 }
